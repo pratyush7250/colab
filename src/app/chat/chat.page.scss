@@ -1,0 +1,43 @@
+ion-tab-bar {
+  --box-shadow: none !important;
+  --border-color: transparent !important;
+}
+
+
+ion-title {
+  font-weight: 600;
+  color: green;
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+.right-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+ion-toolbar ion-icon {
+  color: black;
+}
+.search-bar{
+    border-radius: 10px;
+    
+}
+.time {
+  font-size: 12px;
+}
+
+ion-badge {
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

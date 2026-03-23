@@ -1,0 +1,68 @@
+<ion-header>
+  <ion-toolbar>
+
+    <ion-title>Calls</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon name="search-outline"></ion-icon>
+      </ion-button>
+      <ion-button>
+        <ion-icon name="ellipsis-vertical"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- RECENT -->
+  <ion-list lines="none" class="recent-list">
+
+    <ion-list-header>
+      <ion-label class="section-title">Recent</ion-label>
+    </ion-list-header>
+
+    <ion-item
+      *ngFor="let call of recentCalls"
+      detail="false"
+    >
+      <!-- Avatar -->
+      <ion-avatar slot="start">
+        <img [src]="call.avatar" />
+      </ion-avatar>
+
+      <!-- Name + Meta -->
+      <ion-label>
+        <h2 [class.missed]="call.missed">
+          {{ call.name }}
+        </h2>
+
+        <p class="meta">
+          <ion-icon
+            [name]="call.direction === 'out'
+              ? 'arrow-up-outline'
+              : 'arrow-down-outline'"
+            [class.out]="call.direction === 'out'"
+            [class.in]="call.direction === 'in'"
+          ></ion-icon>
+
+          {{ call.time }}
+        </p>
+      </ion-label>
+
+      <!-- Right Icon -->
+      <ion-icon
+        slot="end"
+        class="call-icon"
+        [name]="call.type === 'video'
+          ? 'videocam-outline'
+          : 'call-outline'"
+      ></ion-icon>
+
+    </ion-item>
+
+  </ion-list>
+
+</ion-content>

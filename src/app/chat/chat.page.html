@@ -1,0 +1,62 @@
+<ion-header>
+  <ion-toolbar class="logo-icon">
+
+    <!-- Title -->
+    <ion-title>WhatsApp</ion-title>
+
+    <!-- Header Icons -->
+    <ion-buttons slot="end">
+      <ion-button (click)="scanBarcode()">
+        <ion-icon name="qr-code-outline" ></ion-icon>
+      </ion-button>
+
+      <ion-button (click)="openCamera()">
+        <ion-icon name="camera-outline"></ion-icon>
+      </ion-button>
+
+      <ion-button>
+        <ion-icon name="ellipsis-vertical"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+
+  </ion-toolbar>
+
+  <!-- Search bar -->
+  <ion-toolbar>
+    <ion-searchbar class="search-bar" 
+      placeholder="Ask Meta AI or Search"
+      animated="true">
+    </ion-searchbar>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-list lines="full">
+
+    <ion-item *ngFor="let chat of chats" (click)="openChat(chat.id)">
+      <ion-avatar slot="start">
+        <img [src]="chat.avatar" />
+      </ion-avatar>
+
+      <ion-label>
+        <h2>{{ chat.name }}</h2>
+        <p>{{ chat.message }}</p>
+      </ion-label>
+
+      <div slot="end" class="right-info">
+        <ion-text color="success" class="time">
+          {{ chat.time }}
+        </ion-text>
+
+        <ion-badge
+          *ngIf="chat.unread > 0"
+          color="success">
+          {{ chat.unread }}
+        </ion-badge>
+      </div>
+    </ion-item>
+
+  </ion-list>
+
+</ion-content>

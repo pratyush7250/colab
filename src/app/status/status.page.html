@@ -1,0 +1,78 @@
+<ion-header>
+  <ion-toolbar class="logo-icon">
+
+    <ion-title>Updates</ion-title>
+
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon name="search-Outline"></ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+
+  </ion-toolbar>
+
+</ion-header>
+
+<ion-content>
+
+  <div class="section-title">Status</div>
+
+  <!-- STATUS HORIZONTAL SCROLL -->
+  <div class="status-container">
+    <div class="status-list">
+
+      <!-- Add Status -->
+      <div class="status-item add-status">
+        <div class="avatar">
+          <img src="https://i.pravatar.cc/150?img=4" />
+          <span class="add-icon">+</span>
+        </div>
+        <p>Add status</p>
+      </div>
+
+      <!-- Status Items -->
+      <div class="status-item" *ngFor="let status of statuses">
+        <div class="avatar">
+          <img [src]="status.img" />
+        </div>
+        <p>{{ status.name }}</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CHANNELS SECTION -->
+<div class="channels-section">
+
+  <div class="channels-header">
+    <div>
+      <h2>Channels</h2>
+      <p>Stay updated on topics that matter to you.</p>
+    </div>
+    <ion-button fill="clear" size="small">Explore</ion-button>
+  </div>
+
+  <!-- Horizontal scroll -->
+  <div class="channels-list">
+
+    <div
+      class="channel-card"
+      *ngFor="let channel of channels"
+    >
+      <div class="channel-avatar">
+        <img [src]="channel.logo" />
+        <span class="verified">✔</span>
+      </div>
+
+      <h3>{{ channel.name }}</h3>
+
+      <button class="follow-btn">Follow</button>
+    </div>
+
+  </div>
+
+</div>
+
+
+</ion-content>

@@ -1,0 +1,68 @@
+.chat-avatar {
+    width: 36px;
+    height: 36px;
+    margin-right: 8px;
+}
+
+.chat-title {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Background */
+.chat-bg {
+    --background: #eeecec;
+}
+
+/* Chat container */
+.chat-container {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Messages */
+.message {
+    max-width: 75%;
+    padding: 3px 10px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    position: relative;
+}
+
+.incoming {
+    background: #ffffff;
+    color: #000000;
+    align-self: flex-start;
+}
+
+.outgoing {
+    background: #73adef;
+    color: #fff;
+    align-self: flex-end;
+}
+
+/* Time */
+.time {
+    display: block;
+    font-size: 10px;
+    opacity: 0.7;
+    text-align: right;
+    margin-top: 4px;
+}
+
+/* Footer */
+.message-box {
+    --background: #ffffff;
+    border-top: 1px solid rgb(177, 175, 175);
+}
+
+.message-input {
+    border-radius: 5px;
+    background: #e0dfdf;
+    padding: 10px 12px;
+    padding-left: 10px;
+    margin: 0 6px;
+    color: #000000;
+}

@@ -1,0 +1,187 @@
+ion-title {
+  font-weight: 600;
+  color: green;
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+/* Section title like WhatsApp */
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 15px 16px 20px;
+  color: #000000;
+}
+
+/* Status wrapper */
+.status-container {
+  padding-bottom: 10px;
+}
+
+/* Horizontal scrolling */
+.status-list {
+  display: flex;
+  gap: 14px;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.status-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Status item */
+.status-item {
+  min-width: 72px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Avatar */
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(45deg, #25d366, #128c7e);
+  position: relative;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #000;
+}
+
+.status-item p {
+  font-size: 12px;
+  margin-top: 6px;
+  white-space: nowrap;
+  color: rgb(55, 56, 55);
+  font-size: 12px;
+}
+
+/* Add Status */
+.add-status .avatar {
+  background: #2a2a2a;
+}
+
+.add-icon {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  background: #25d366;
+  color: #000;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.channels-section {
+  padding: 16px;
+  color: #000;
+}
+
+.channels-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.channels-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.channels-header p {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 0;
+}
+
+/* Horizontal scroll */
+.channels-list {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.channels-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card */
+.channel-card {
+    margin-top: 10px;
+  min-width: 145px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px 12px;
+  text-align: center;
+  border:2px solid rgb(215, 215, 215)
+  }
+
+/* Avatar */
+.channel-avatar {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 10px;
+}
+
+.channel-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Verified tick */
+.verified {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  background: #25d366;
+  color: #fff;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Channel name */
+.channel-card h3 {
+  font-size: 14px;
+  margin: 8px 0 12px;
+  font-weight: 500;
+}
+
+/* Follow button */
+.follow-btn {
+  background: #e7fbf3;
+  color: #128c7e;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 600;
+}
